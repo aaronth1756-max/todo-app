@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(
+        135deg,
+        #4facfe,
+        #00f2fe);
+        min-height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        padding:20px;
+}
+.container{
+    width:100%;
+    max-width:650px;
+    background-color:white;
+    padding:12px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+h1{
+    margin-top:10px;
+    text-align:center;
+    margin-bottom:25px;
+    color:#333;
+}
+.inputform{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-bottom:25px;
+}
+input,textarea{
+    width:100%;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:0.3s;
+}
+input:focus,
+textarea:focus{
+    border-color:#4facfe;
+}
+textarea{
+    resize:none;
+    height:100px;
+}
+#addbtn{
+    background-color:#4facfe;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+#addbtn:hover{
+    background-color:#2196f3;
+    transform:scale(1.05);
+}
+.task{
+    background-color:#f9f9f9;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:15px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+.task h3{
+    color:#333;
+    margin-bottom:10px;
+}
+.completedtask{
+    opacity:0.7;
+    border-left:8px solid #4caf50;
+}
+.completedtask h3{
+    text-decoration:line-through;
+    color:#777;
+}
+.task p{
+    margin-bottom:10px;
+    color:#555;
+}
+.task button{
+    padding:8px 14px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+.task button:first-of-type{
+    background-color:#4caf50;
+    color:white;
+}
+.task button:first-of-type:hover{
+    background-color:#388e3c;
+    transform:scale(1.05);
+}
+.task button:last-of-type{
+    background-color:#f44336;
+    color:white;
+}
+.task button:last-of-type:hover{
+    background-color:#d32f2f;
+    transform:scale(1.05);
+}
+button:disabled{
+    background-color:#999 !important;
+    cursor:not-allowed;
+    opacity:0.6;
+    transform:none !important;
+}
+.empty-message{
+    text-align:center;
+    color:#777;
+    font-size:18px;
+    padding:20px;
+}
